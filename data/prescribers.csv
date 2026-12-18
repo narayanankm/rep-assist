@@ -1,0 +1,41 @@
+prescriber_id,name,specialty,practice,city,state
+P0001,Dr. Robert Bennett,Heart Failure,Springfield Cardiovascular Group,Springfield,IL
+P0002,Dr. Mei Mitchell,Interventional Cardiology,Columbus Cardiology Clinic,Columbus,OH
+P0003,Dr. Wei Liang,Cardiology,Boston Cardiology Clinic,Boston,MA
+P0004,Dr. Maria Abara,Interventional Cardiology,Houston Cardiovascular Group,Houston,TX
+P0005,Dr. Grace Tanaka,Interventional Cardiology,Chicago Heart Associates,Chicago,IL
+P0006,Dr. Mei Iyer,Heart Failure,Houston Heart Associates,Houston,TX
+P0007,Dr. Mei Kowalski,Cardiology,Cleveland Cardiology Clinic,Cleveland,OH
+P0008,Dr. Michael Rahman,Interventional Cardiology,New York Cardiovascular Group,New York,NY
+P0009,Dr. David Gupta,Heart Failure,Worcester Cardiovascular Group,Worcester,MA
+P0010,Dr. Rahul Romano,Cardiology,Atlanta Heart Associates,Atlanta,GA
+P0011,Dr. Daniel Sharma,Interventional Cardiology,Pittsburgh Cardiovascular Group,Pittsburgh,PA
+P0012,Dr. Wei Chen,Cardiology,Raleigh Heart Associates,Raleigh,NC
+P0013,Dr. Sofia Mendez,Cardiology,Tampa Cardiovascular Group,Tampa,FL
+P0014,Dr. Mei Schultz,Cardiology,Savannah Cardiology Clinic,Savannah,GA
+P0015,Dr. Michael Fischer,Cardiology,Raleigh Cardiovascular Group,Raleigh,NC
+P0016,Dr. Rahul Russo,Heart Failure,Atlanta Heart Associates,Atlanta,GA
+P0017,Dr. James Ito,Interventional Cardiology,Philadelphia Heart Associates,Philadelphia,PA
+P0018,Dr. Aisha Quinn,Cardiology,San Diego Heart Associates,San Diego,CA
+P0019,Dr. Susan Kaplan,Heart Failure,New York Heart Associates,New York,NY
+P0020,Dr. Mei Novak,Cardiology,Atlanta Heart Associates,Atlanta,GA
+P0021,Dr. Thomas Brennan,Heart Failure,Tampa Cardiovascular Group,Tampa,FL
+P0022,Dr. Omar Lindqvist,Heart Failure,Buffalo Cardiology Clinic,Buffalo,NY
+P0023,Dr. Maria Farouk,Cardiology,Raleigh Heart Associates,Raleigh,NC
+P0024,Dr. Daniel Ortega,Cardiology,Los Angeles Heart Associates,Los Angeles,CA
+P0025,Dr. Wei Nakamura,Cardiology,Los Angeles Cardiovascular Group,Los Angeles,CA
+P0026,Dr. Aisha Haddad,Cardiology,Buffalo Cardiology Clinic,Buffalo,NY
+P0027,Dr. Susan Morales,Interventional Cardiology,Worcester Cardiovascular Group,Worcester,MA
+P0028,Dr. Grace Castillo,Interventional Cardiology,Dallas Cardiovascular Group,Dallas,TX
+P0029,Dr. Robert Hughes,Interventional Cardiology,Los Angeles Cardiology Clinic,Los Angeles,CA
+P0030,Dr. David Adeyemi,Heart Failure,New York Cardiovascular Group,New York,NY
+P0031,Dr. Kevin Larsen,Cardiology,Tampa Heart Associates,Tampa,FL
+P0032,Dr. Mei Whitaker,Cardiology,Houston Heart Associates,Houston,TX
+P0033,Dr. Aisha Okafor,Cardiology,Cleveland Cardiovascular Group,Cleveland,OH
+P0034,Dr. Omar Jensen,Interventional Cardiology,Columbus Cardiovascular Group,Columbus,OH
+P0035,Dr. James Duval,Cardiology,Raleigh Cardiovascular Group,Raleigh,NC
+P0036,Dr. Michael Eriksen,Cardiology,Boston Heart Associates,Boston,MA
+P0037,Dr. Robert Patel,Heart Failure,Charlotte Heart Associates,Charlotte,NC
+P0038,Dr. Susan O'Brien,Interventional Cardiology,Boston Heart Associates,Boston,MA
+P0039,Dr. Sofia Gonzalez,Cardiology,Boston Cardiovascular Group,Boston,MA
+P0040,Dr. Rahul Petrova,Cardiology,Raleigh Cardiology Clinic,Raleigh,NC
